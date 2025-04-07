@@ -7,7 +7,7 @@
 * [핵심 Hooks 소개]()
 
 ### 🤝 협업 전략
-* [Git Convention]()
+* [Commit Convention](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention)
 * [Coding Convention]()
 * [폴더 구조]()
 
