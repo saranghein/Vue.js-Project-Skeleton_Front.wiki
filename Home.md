@@ -113,6 +113,6 @@
 
 | 👀 프로젝트 소개 | 🤝 협업 전략 | 🧯 트러블슈팅 | 🧐 더 나은 개발을 위한 노력 | 🤔 더 나은 선택을 위한 논의 |
 | :--------------: | :----------: | :--------------------: | :--------------------: | :--------------------: 
-| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href=''>Git Convention</a></li><li><a href=''>Coding Convention</a></li><li><a href=''>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
+| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href=''>Git Convention</a></li><li><a href=''>Coding Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
 
 </div>
