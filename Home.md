@@ -100,7 +100,7 @@
   
 | 배포 페이지 | 노션 페이지 |
 | :---: | :---: |
-| <a href=""> 가계부 바로가기 </a>  | <a href=""> 👉 Notion Project 바로가기 </a> |
+| <a href=""> 가계부 바로가기 </a>  | <a href="https://terrific-cerise-03f.notion.site/Payday-Mayday-1ce3e80afd13804ca4f3fdf81b06fa9d?pvs=4"> 👉 Notion Project 바로가기 </a> |
  </div>
 <br/>
 
@@ -113,6 +113,6 @@
 
 | 👀 프로젝트 소개 | 🤝 협업 전략 | 🧯 트러블슈팅 | 🧐 더 나은 개발을 위한 노력 | 🤔 더 나은 선택을 위한 논의 |
 | :--------------: | :----------: | :--------------------: | :--------------------: | :--------------------: 
-| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href=''>Git Convention</a></li><li><a href=''>Coding Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
+| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href=''>Git Convention</a></li><li><a href='https://terrific-cerise-03f.notion.site/Github-Convention-1ce3e80afd138090b812da995e7ca8fd?pvs=4'>Branch Convention</a></li><li><a href='https://terrific-cerise-03f.notion.site/Branch-Convention-1ce3e80afd1380d2bf74e88f421fc6b3?pvs=4'>폴더 구조</a></li><li><a href='https://terrific-cerise-03f.notion.site/1ce3e80afd13807886a1ca345d4f3d4d?pvs=4'>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
 
 </div>
