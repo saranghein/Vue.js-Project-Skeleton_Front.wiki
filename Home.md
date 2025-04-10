@@ -113,6 +113,6 @@
 
 | 👀 프로젝트 소개 | 🤝 협업 전략 | 🧯 트러블슈팅 | 🧐 더 나은 개발을 위한 노력 | 🤔 더 나은 선택을 위한 논의 |
 | :--------------: | :----------: | :--------------------: | :--------------------: | :--------------------: 
-| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href='https://terrific-cerise-03f.notion.site/Github-Convention-1ce3e80afd138090b812da995e7ca8fd?pvs=4'>Git Convention</a></li><li><a href='https://terrific-cerise-03f.notion.site/Branch-Convention-1ce3e80afd1380d2bf74e88f421fc6b3?pvs=4'>Branch Convention</a></li><li><a href='https://terrific-cerise-03f.notion.site/1ce3e80afd13807886a1ca345d4f3d4d?pvs=4'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
+| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention'>Commit Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5'>Branch 전략</a></li><li><a href='https://terrific-cerise-03f.notion.site/1ce3e80afd13807886a1ca345d4f3d4d?pvs=4'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
 
 </div>
