@@ -100,7 +100,7 @@
   
 | 배포 페이지 | 노션 페이지 |
 | :---: | :---: |
-| <a href=""> 가계부 바로가기 </a>  | <a href="https://terrific-cerise-03f.notion.site/Payday-Mayday-1ce3e80afd13804ca4f3fdf81b06fa9d?pvs=4"> 👉 Notion Project 바로가기 </a> |
+| <a href="https://payday-mayday.vercel.app/"> 가계부 배포 페이지 바로가기 </a>  | <a href="https://terrific-cerise-03f.notion.site/Payday-Mayday-1ce3e80afd13804ca4f3fdf81b06fa9d?pvs=4"> 👉 Notion Project 바로가기 </a> |
  </div>
 <br/>
 
