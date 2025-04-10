@@ -14,8 +14,14 @@
 
 | 화면                                                                                                                              | 기능                                                                         |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-|//이미지
- | <b>홈 화면</b> <br> 홈 화면                  |
+|<img  width="250px" alt="홈-이미지" src="https://github.com/user-attachments/assets/6b75b9be-13f8-4a86-bb23-f8618615b86c"/> | <b>홈 화면(모바일) </b> <br>- 지출/수입 정보 요약 <br> - 그래프 활용 <br> - 애니메이션 |
+| <img  width="500px" alt="홈-데스크탑-이미지" src="https://github.com/user-attachments/assets/d1a312e6-94de-44ac-a31a-540e2648d03b"/> | <b>홈 화면(데스크탑)</b> <br>- 반응형 구현 |
+| <img width="250px" alt="사이드바-이미지" src="https://github.com/user-attachments/assets/c20b6895-9b48-43b1-9211-24e4953717b4"/> | <b>사이드바 </b> <br>- 사용자 정보 <br> - 라우팅 |
+| <img width="250px" alt="캘린더-이미지" src="https://github.com/user-attachments/assets/4a6041d8-32de-4dd4-b177-7f13cc70e238"/> | <b>홈 화면 - 캘린더 기능 </b> <br>- 캘린더로 내역 표기 <br> - 상세 내역 |
+| <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/d5a4a967-8518-44ff-aa5c-2700bcde0b86"/> | <b>거래 내역 등록</b> <br>- 입력 폼에 거래 내역 정보 등록 <br> - 유효성 검사 |
+| <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/42d74d7e-c72c-4aa6-9a8b-b7139ebc0eba"/> | <b>거래 내역 등록</b> <br>- 입력 폼에 거래 내역 정보 등록 <br> - 유효성 검사 |
+| <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/d5a4a967-8518-44ff-aa5c-2700bcde0b86"/> | <b>거래 내역 등록</b> <br>- 입력 폼에 거래 내역 정보 등록 <br> - 유효성 검사 |
+
 
 </div>
 
@@ -100,7 +106,7 @@
   
 | 배포 페이지 | 노션 페이지 |
 | :---: | :---: |
-| <a href="https://payday-mayday.vercel.app/"> 가계부 배포 페이지 바로가기 </a>  | <a href="https://terrific-cerise-03f.notion.site/Payday-Mayday-1ce3e80afd13804ca4f3fdf81b06fa9d?pvs=4"> 👉 Notion Project 바로가기 </a> |
+| <a href="https://payday-mayday.vercel.app/"> 가계부 바로가기 </a>  | <a href="https://terrific-cerise-03f.notion.site/Payday-Mayday-1ce3e80afd13804ca4f3fdf81b06fa9d?pvs=4"> 👉 Notion Project 바로가기 </a> |
  </div>
 <br/>
 
@@ -113,6 +119,6 @@
 
 | 👀 프로젝트 소개 | 🤝 협업 전략 | 🧯 트러블슈팅 | 🧐 더 나은 개발을 위한 노력 | 🤔 더 나은 선택을 위한 논의 |
 | :--------------: | :----------: | :--------------------: | :--------------------: | :--------------------: 
-| <ul><li><a href=''>서비스 플로우</a></li><li><a href=''>프로젝트 주요 기능 소개</a></li><li><a href=''>기술 스택 소개 및 선택 이유</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention'>Commit Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5'>Branch 전략</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
+| <ul><li><a href=''>서비스 플로우</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C'>프로젝트 주요 기능 소개</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention'>Commit Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5'>Branch 전략</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
 
 </div>
