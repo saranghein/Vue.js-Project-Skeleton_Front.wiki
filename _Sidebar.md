@@ -4,6 +4,7 @@
 * [💚 서비스 플로우](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%92%9A-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 * [🚀 프로젝트 주요 기능 소개](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
 * [✨재사용 함수(util)](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%E2%9C%A8%EC%9E%AC%EC%82%AC%EC%9A%A9-%ED%95%A8%EC%88%98(util))
+* [💭 ERD](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%92%AD-ERD)
 
 ### 🤝 협업 전략
 * [🍀 Commit Convention](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention)
