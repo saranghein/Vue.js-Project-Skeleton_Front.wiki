@@ -12,6 +12,7 @@
 
 ### 🧯 트러블슈팅
 * [🔥 [트러블슈팅] 백엔드 배포](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC)
+* [🔥 [트러블슈팅] 레이아웃 고민](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EA%B3%A0%EB%AF%BC)
 ### 🧐 더 나은 개발을 위한 노력
 * [반응형 적용]()
 * [Github Actions를 활용한 CI/CD]()
