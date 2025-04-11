@@ -11,7 +11,7 @@
 * [폴더 구조](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0)
 
 ### 🧯 트러블슈팅
-* [🔥 이슈]()
+* [🔥 [트러블슈팅] 백엔드 배포](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC)
 ### 🧐 더 나은 개발을 위한 노력
 * [반응형 적용]()
 * [Github Actions를 활용한 CI/CD]()
