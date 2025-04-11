@@ -1,14 +1,31 @@
 <div>
-  <div align="left">
-    <a align="right" href="https://github.com/saranghein/Vue.js-Project-Skeleton_Front/">
+  <div align="left" >
+    <a align="right" href="https://github.com/saranghein/Vue.js-Project-Skeleton_Front">
     </a>
     <h1 align="left">
-      🍀
-      <font align="left" size="6" color="#FF2176"> 가계부 서비스 </font>
+      <img align="left" src="https://github.com/user-attachments/assets/e586bb00-53cc-4158-b58d-9c64459aa243" width="200"/>
+      <font align="left" size="6" color="#55EFC4"> PAYDAY MAYDAY </font>
     </h1>
 
-### (서비스 설명)
-   
+### 월급의 행방을 찾아서 - 가계부 서비스
+
+  <div align="left">
+    <img src="https://img.shields.io/github/stars/saranghein/Vue.js-Project-Skeleton_Front?style=flat-square&color=yellow" alt="GitHub stars" />
+    <img src="https://img.shields.io/github/forks/saranghein/Vue.js-Project-Skeleton_Front?style=flat-square&color=lightblue" alt="GitHub forks" />
+    <img src="https://img.shields.io/github/issues/saranghein/Vue.js-Project-Skeleton_Front?style=flat-square&color=orange" alt="GitHub issues" />
+    <img src="https://img.shields.io/github/issues-closed/saranghein/Vue.js-Project-Skeleton_Front?style=flat-square&color=red" alt="Closed issues" />
+    <img src="https://img.shields.io/github/issues-pr/saranghein/Vue.js-Project-Skeleton_Front?style=flat-square&color=brightgreen" alt="Open PRs" />
+    <img src="https://img.shields.io/github/issues-pr-closed/saranghein/Vue.js-Project-Skeleton_Front?style=flat-square&color=red" alt="Closed PRs" />
+  </div>
+</div>
+
+
+
+<br/>
+<br/>
+<br/>
+<br/>
+</a>
 
 ## 🚀 핵심 기능 소개
 
