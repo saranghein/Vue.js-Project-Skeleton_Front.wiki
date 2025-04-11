@@ -6,9 +6,9 @@
 * [✨재사용 함수(util)](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%E2%9C%A8%EC%9E%AC%EC%82%AC%EC%9A%A9-%ED%95%A8%EC%88%98(util))
 
 ### 🤝 협업 전략
-* [Commit Convention](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention)
-* [Branch 전략](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5)
-* [폴더 구조](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0)
+* [🍀 Commit Convention](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention)
+* [🌴 Branch 전략](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5)
+* [📁 폴더 구조](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0)
 
 ### 🧯 트러블슈팅
 * [🔥 [트러블슈팅] 백엔드 배포](https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%5D-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%B0%B0%ED%8F%AC)
