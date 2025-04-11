@@ -29,17 +29,14 @@
 
 | 화면                                                                                                                              | 기능                                                                         |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-|<img  width="250px" alt="홈-이미지" src="https://github.com/user-attachments/assets/6b75b9be-13f8-4a86-bb23-f8618615b86c"/> | <b>홈 화면(모바일) </b> <br>- 지출/수입 정보 요약 <br> - 그래프 활용 <br> - 애니메이션 |
-| <img  width="500px" alt="홈-데스크탑-이미지" src="https://github.com/user-attachments/assets/d1a312e6-94de-44ac-a31a-540e2648d03b"/> | <b>홈 화면(데스크탑)</b> <br>- 반응형 구현 |
+|<img  width="250px" alt="홈-이미지" src="https://github.com/user-attachments/assets/6b75b9be-13f8-4a86-bb23-f8618615b86c"/><img width="250px" alt="캘린더-이미지" src="https://github.com/user-attachments/assets/4a6041d8-32de-4dd4-b177-7f13cc70e238"/> | <b>홈 화면(모바일) </b> <br>- 지출/수입 정보 요약 <br> - 그래프 활용 <br> - 애니메이션 |
 | <img width="250px" alt="사이드바-이미지" src="https://github.com/user-attachments/assets/c20b6895-9b48-43b1-9211-24e4953717b4"/> | <b>사이드바 </b> <br>- 사용자 정보 <br> - 라우팅 |
-| <img width="250px" alt="캘린더-이미지" src="https://github.com/user-attachments/assets/4a6041d8-32de-4dd4-b177-7f13cc70e238"/> | <b>홈 화면 - 캘린더 기능 </b> <br>- 캘린더로 내역 표기 <br> - 상세 내역 |
 | <img width="250px" alt="거래내역-등록-이미지" src="https://github.com/user-attachments/assets/d5a4a967-8518-44ff-aa5c-2700bcde0b86"/> <img width="250px" alt="거래내역-등록-이미지" src="https://github.com/user-attachments/assets/fa1d0172-a872-46de-85d4-fb483b52c9cd"/> | <b>거래 내역 등록</b> <br>- 입력 폼에 거래 내역 정보 등록 <br> - 유효성 검사 |
 | <img width="250px" alt="거래내역-상세-이미지" src="https://github.com/user-attachments/assets/b2d7b2ce-7541-42e7-81cd-2172bddf3e82"/> <img width="250px" alt="거래내역-상세-필터링-이미지" src="https://github.com/user-attachments/assets/04e0a218-f08d-448d-b4c3-ef474483919b"/> | <b>거래 내역 상세</b> <br>- 거래 내역 상세 확인 <br> - 필터링 |
-| <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/29670647-0e40-4af4-b202-415f12da6c1f"/> | <b>마이페이지</b> <br>- 마이페이지 <br> - 유저 정보  |
-| <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/d54d1af9-8b30-4a6c-b13a-1e261ddf97d8"/> |<b> 개인정보 편집 페이지 </b> <br>- 유저 정보 수정 <br> - 유효성 검사  |
+| <img width="250px" alt="거래내역-수정-이미지" src="https://github.com/user-attachments/assets/9df0907e-c630-4a22-b2e7-b0d9c64f6bac"/> | <b>거래 내역 수정</b> <br>- 거래 내역 수정/삭제 <br> - 거래내역 수정 페이지 |
+| <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/29670647-0e40-4af4-b202-415f12da6c1f"/> <img width="250px" alt="거래내역-이미지" src="https://github.com/user-attachments/assets/d54d1af9-8b30-4a6c-b13a-1e261ddf97d8"/>| <b>마이페이지 및 마이페이지 수정 페이지</b> <br>- 마이페이지 <br> - 유저 정보 확인/수정 <br> - 유효성 검사  |
 
 
-</div>
 
 <br/>
 
@@ -133,8 +130,8 @@
 
 <div>
 
-| 👀 프로젝트 소개 | 🤝 협업 전략 | 🧯 트러블슈팅 | 🧐 더 나은 개발을 위한 노력 | 🤔 더 나은 선택을 위한 논의 |
-| :--------------: | :----------: | :--------------------: | :--------------------: | :--------------------: 
-| <ul><li><a href=''>서비스 플로우</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C'>🚀 프로젝트 주요 기능 소개</a></li><li><a href=''>핵심 Hooks 설명</a></li></ul> | <ul><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention'>Commit Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5'>Branch 전략</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0'>폴더 구조</a></li><li><a href=''>노션 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''>예시</a></li> | <ul><li><a href=''>예시</a></li>
+| 👀 프로젝트 소개 | 🤝 협업 전략 | 🧯 트러블슈팅 | 🧐 더 나은 개발을 위한 노력 |
+| :--------------: | :----------: | :--------------------: | :--------------------: |
+| <ul><li><a href=''>서비스 플로우</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C'>🚀 프로젝트 주요 기능 소개</a></li></ul> | <ul><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/Commit-Convention'>Commit Convention</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%F0%9F%94%A5Branch-%EC%A0%84%EB%9E%B5%F0%9F%94%A5'>Branch 전략</a></li><li><a href='https://github.com/saranghein/Vue.js-Project-Skeleton_Front/wiki/%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0'>폴더 구조</a></li><li><a href=''>깃허브 프로젝트 활용</a></li></ul> | <ul><li><a href="">🔥이슈1</a></li></ul> | <ul><li><a href=''> Github Actions를 활용한 CI/CD </a></li><li><a href=''> 프론트&백 배포 </a></li> </ul>|
 
 </div>
