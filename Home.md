@@ -1,9 +1,7 @@
 <div>
   <div align="left" >
-    <a align="right" href="https://github.com/saranghein/Vue.js-Project-Skeleton_Front">
-    </a>
     <h1 align="left">
-      <img align="left" src="https://github.com/user-attachments/assets/e586bb00-53cc-4158-b58d-9c64459aa243" width="200"/>
+    <img align="left" src="https://github.com/user-attachments/assets/e586bb00-53cc-4158-b58d-9c64459aa243" width="200"/>
       <font align="left" size="6" color="#55EFC4"> PAYDAY MAYDAY </font>
     </h1>
 
